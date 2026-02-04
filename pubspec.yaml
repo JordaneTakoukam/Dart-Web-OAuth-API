@@ -1,0 +1,25 @@
+name: auth_api
+description: A Dart backend API for Supabase authentication
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  # Web server
+  shelf: ^1.4.1
+  shelf_router: ^1.1.4
+  shelf_cors_headers: ^0.1.5
+
+  # Environment variables
+  dotenv: ^4.2.0
+
+  # HTTP client
+  http: ^1.2.2
+
+  # Supabase Dart SDK
+  supabase: ^2.0.3
+
+dev_dependencies:
+  lints: ^5.0.0
